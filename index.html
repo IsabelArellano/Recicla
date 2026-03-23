@@ -8,46 +8,51 @@
 <body>
 
 <h1>⚠️ Evita la contaminación hospitalaria ⚠️</h1>
+
+<!-- pantalla de código -->
+<div id="codeScreen">
+  <p>🔒 Introduce el código de acceso para jugar:</p>
+  <input type="text" id="codeInput" placeholder="Ej: 5-8-2-6">
+  <button id="codeButton">✅ Enviar</button>
+  <p id="codeMessage" style="color:red;"></p>
+</div>
+
 <!-- explicación del juego -->
-<div id="gameDescription">
+<div id="gameDescription" style="display:none;">
   <p>🧹 Ayuda a mantener limpio el hospital.</p>
   <p>⬅️➡️ Mueve los residuos y colócalos en su contenedor correcto ♻️.</p>
   <p>✅ Acierta para ganar puntos y subir de nivel, ❌ errores restan aciertos.</p>
 
   <!-- lista de residuos -->
   <h3>🗑️ Residuos que aparecerán:</h3>
-
   <div id="residuosInfo">
-
     <div class="residuoItem">
       <img src="imagenes_residuos/jeringa.png">
       <p>Jeringa</p>
     </div>
-
     <div class="residuoItem">
       <img src="imagenes_residuos/guantes.png">
       <p>Guantes</p>
     </div>
-
     <div class="residuoItem">
       <img src="imagenes_residuos/citoestatico.png">
       <p>Citoestático</p>
     </div>
-
     <div class="residuoItem">
       <img src="imagenes_residuos/bisturi.png">
       <p>Bisturí</p>
     </div>
-
     <div class="residuoItem">
       <img src="imagenes_residuos/radiografia.png">
       <p>Radiografía</p>
     </div>
-
   </div>
 
   <button id="playButton">▶️ Jugar</button>
 </div>
+
+<!-- cronómetro -->
+<div id="timer" style="display:none; font-size:24px; margin:10px;"></div>
 
 <!-- marcador -->
 <div id="score" style="display:none;">
@@ -67,28 +72,22 @@ Nivel: <span id="level">1</span>
 
     <!-- contenedores -->
     <div id="bins">
-
         <div class="bin" data-type="tipo3">
             <img src="iamgenes_bin/punxants.webp">
         </div>
-
         <div class="bin" data-type="tipo4">
             <img src="iamgenes_bin/citotoxics.jpg">
         </div>
-
         <div class="bin" data-type="tipo2">
             <img src="iamgenes_bin/tipus1.png">
         </div>
-
         <div class="bin" data-type="tipo4">
             <img src="iamgenes_bin/radiografies.jpg">
         </div>
-
     </div>
 
 </div>
 
 <script src="game.js"></script>
-
 </body>
 </html>
